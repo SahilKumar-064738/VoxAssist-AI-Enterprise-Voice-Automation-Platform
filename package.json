@@ -1,0 +1,25 @@
+{
+  "name": "ai-voice-agent",
+  "version": "2.0.0",
+  "description": "Full AI Voice Agent — bilingual, user audit, appointment scheduling, feature registry",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon --ignore 'data/*' --ignore 'src/session/sessions/*' src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "fs-extra": "^11.3.4",
+    "groq-sdk": "^1.1.2",
+    "pdfkit": "^0.18.0",
+    "twilio": "^5.13.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

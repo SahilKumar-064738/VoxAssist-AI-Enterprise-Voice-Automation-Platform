@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/users/
+data/reports/
+data/audits/
+data/leads.json
+data/logs.json
+data/schedules.json
+*.tmp
